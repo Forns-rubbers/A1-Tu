@@ -1,0 +1,224 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+
+}
+
+:root {
+    --void: #05060A;
+    --panel: #0B0E17;
+    --grid-line: rgba(0, 255, 209, 0.07);
+    --cyan: #00FFD1;
+    --magenta: #FF2E9F;
+    --text: #D9F5FF;
+    --text-dim: #5E7080;
+    --warn: #FFB800;
+}
+
+body {
+    background-color: var(--void);
+}
+
+/* }linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) 0 0 / 40px 40px, var(--void */
+
+body::selection {
+    background-color: var(--magenta);
+    color: black;
+}
+
+span {
+    color: #00FFD1;
+}
+
+/* menu */
+
+.logo h1 {
+    color: var(--text);
+    font-size: 1rem;
+}
+
+header {
+    background-color: var(--void);
+    opacity: 1;
+    position: sticky;
+    left: 0;
+    top: 0;
+    padding: 2rem 0;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1640px;
+    margin: 0 auto;
+    z-index: 99;
+
+}
+
+.container {
+
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.menu ul {
+    display: flex;
+    gap: 20px;
+    letter-spacing: 1px;
+}
+
+.menu ul li {
+    list-style: none;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: var(--text-dim);
+    font-size: 1rem;
+}
+
+.menu ul li a:hover {
+    color: var(--magenta);
+    transition: ease-in 3s step-end;
+}
+/* menu */
+
+
+/* main */
+
+main {
+    margin-top: 7rem;
+    min-height: 80vh;
+}
+
+.title-container {
+    margin-top: 20rem;
+}
+
+.title-container h1 {
+    color: var(--text);
+    font-size: 4rem;
+}
+
+.title-container p {
+    color: var(--warn);
+}
+/* main */
+
+/* section about me */
+
+.aboutMe-sec{ 
+    margin-bottom: 20rem;
+}
+
+.aboutMe-main h1 {
+    color: var(--text);
+    margin-bottom: 25px;
+    font-size: 2.5rem;
+}
+
+.card-aboutMe {
+    width: 500px;
+    height: fit-content;
+    padding: 2rem;
+    border: 2px solid var(--cyan);
+    background-color: var(--panel);
+}
+
+.cardrow-up span:first-child {
+    color: var(--text);
+}
+
+.cardrow-up span:last-child {
+    color: var(--cyan);
+}
+
+.cardrow-up {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed var(--text-dim);
+    font-size: 1rem;
+    padding: 10px 0;
+}
+
+.card-middle{
+    border-bottom: 1px solid;
+    padding: 1rem 0 0 .7rem;
+    color: var(--text);
+}
+
+.cardrow-down {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed var(--text-dim);
+    font-size: 1rem;
+    padding: 10px 0;
+}
+
+.cardrow-down span:first-child{
+    color: var(--text);
+}
+
+.cardrow-down span:last-child{
+    color: var(--cyan);
+}
+
+.aboutMain-blog {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-img {
+    border: 2px var(--cyan);
+}
+
+/* section */
+
+/* section what i buit*/
+
+.sec-head h1 {
+    color: var(--text);
+    margin-bottom: 3rem;
+}
+
+.second-menu {
+    margin-bottom: 20rem;
+}
+
+.sec-head p {
+    color: var(--warn);
+}
+
+.sec-head p::before{
+    content: '//  ';
+    color: var(--text-dim);
+}
+
+.card-sec p span {
+    color: var(--cyan);
+}
+
+.card-sec p {
+    color: var(--text);
+}
+
+.card-sec ul li:last-child {
+    margin-top: 3rem;
+}
+
+
+.third-menu {
+    color: var(--text);
+}
+
+.third-menu p {
+    color: var(--warn);
+}
+
+.third-menu h1 {
+    margin: 0 0 3rem 0;
+}
+
+.card-third ul li {
+    list-style: none;
+}
